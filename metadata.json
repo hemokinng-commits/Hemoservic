@@ -1,0 +1,6 @@
+{
+  "name": "TruckAid Global",
+  "description": "Global 3D roadside assistance platform for heavy trucks, trailers, and reefers with live workshop tracking, workshop portal, and exportable Next.js + PostGIS scaffold.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
